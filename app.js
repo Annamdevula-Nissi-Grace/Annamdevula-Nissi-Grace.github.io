@@ -118,7 +118,7 @@ const PROJECTS = [
     year: "2026",
     featured: true,
     image: "./assets/bitcoin-aml.jpg",
-    imageAlt: "Editorial network graph illustration representing Elliptic Bitcoin transaction flows and anomaly clusters",
+    imageAlt: "Actual held-out test AUPRC benchmark bar chart across 9 models from the audited Elliptic Bitcoin execution",
     summary:
       "Audited PyTorch execution across 203,769 Bitcoin transactions and 234,355 directed edges (time steps 1–49). Compares tabular baselines, graph edge propagation, and a 4-qubit state-vector variational quantum circuit under strict-inductive splits with exact paired statistical testing.",
     metrics: [
@@ -152,31 +152,31 @@ const PROJECTS = [
     id: "energy-theft",
     index: "02",
     title: "Energy Theft Detection System",
-    subtitle: "End-to-end binary classification pipeline deployed with Gradio & Hugging Face Spaces",
+    subtitle: "Leakage-free XGBoost classification pipeline deployed with Gradio & Hugging Face Spaces",
     category: "ML & Research",
     year: "2025–2026",
     featured: true,
     image: "./assets/energy-theft.jpg",
-    imageAlt: "Minimalist electrical load curve with a highlighted sienna anomaly bar",
+    imageAlt: "Held-out test ROC curve (AUC = 0.9486) and confusion matrix (92.19% accuracy) from the Energy Theft XGBoost evaluation",
     summary:
-      "Binary classification system (XGBoost + scikit-learn preprocessing) classifying electricity consumption as Normal or Abnormal (potential theft) across 8 behavioral and billing features. Persists fitted scalers and categorical encoders via Joblib for repeatable real-time inference inside an interactive Gradio web app.",
+      "Binary classification system (XGBoost + scikit-learn 1.6.1 preprocessing) classifying electricity usage as Normal or Abnormal (potential theft) across 8 features, achieving 92.19% held-out test accuracy (0.9486 ROC-AUC) with persisted Joblib artifacts and a Gradio interface.",
     metrics: [
-      { value: "90%+", label: "Classification Accuracy" },
-      { value: "8", label: "Engineered Features" },
-      { value: "Live UI", label: "Gradio / HF Spaces" },
+      { value: "92.19%", label: "Test Accuracy" },
+      { value: "0.9486", label: "Test ROC-AUC" },
+      { value: "HF Space", label: "Gradio Web UI" },
     ],
     stack: ["Python", "XGBoost", "scikit-learn", "Pandas", "Joblib", "Gradio"],
     githubUrl: "https://github.com/Annamdevula-Nissi-Grace/Energy_Theft_Detection",
-    liveUrl: null,
+    liveUrl: "https://huggingface.co/spaces/nissipradeep1317/power_theft",
     problem:
-      "Power utilities experience significant revenue loss and grid instability from undetected electricity theft. A transparent, repeatable classifier with confidence scoring helps surface abnormal accounts quickly.",
+      "Power utilities experience significant revenue loss and grid instability from undetected electricity theft. A transparent, leakage-free classifier with calibrated probability scores helps surface abnormal accounts quickly.",
     highlights: [
-      "Engineered and preprocessed 8 numerical and categorical features: Age, Energy Consumption, Previous Bills, Average Temperature, Location, Time of Use, Payment Method, and Consumption Type.",
-      "Saved separate model.pkl, scaler.pkl, and encoder.pkl artifacts so inference matches training preprocessing consistently without skew.",
-      "Evaluated predictions against ground-truth labels and surfaced confidence scores alongside Normal / Abnormal class labels in a Gradio interface designed for Hugging Face Spaces.",
+      "Trained and evaluated on a 1,600-record stratified split (80/20), fitting MinMaxScaler and OneHotEncoder strictly on the 8 training features (14 encoded inputs, zero target leakage).",
+      "XGBoost achieved 92.19% held-out test accuracy, 0.9300 abnormal precision, 0.8815 abnormal F1, and 0.9486 ROC-AUC (outperforming the 90.00% Logistic Regression baseline).",
+      "Includes reproducible train_pipeline.py, evaluation_metrics.json, held-out ROC & confusion matrix figure, and an interactive Gradio web interface hosted on Hugging Face Spaces.",
     ],
     limitation:
-      "Built for academic demonstration; production utility deployment would require longitudinal smart-meter telemetry, class-imbalance calibration, and region-specific drift monitoring.",
+      "Built on a controlled academic utility benchmark; production grid rollout requires longitudinal smart-meter telemetry and drift monitoring.",
   },
   {
     id: "placementpilot",
@@ -187,57 +187,56 @@ const PROJECTS = [
     year: "2026",
     featured: true,
     image: "./assets/placementpilot.jpg",
-    imageAlt: "Architectural geometric steps illustrating structured career skill progression",
+    imageAlt: "Live screenshot of the PlacementPilot AI dashboard showing Nissi's placement readiness metrics, tasks, and navigation suite",
     summary:
-      "Production-style multi-screen web app deployed on Vercel helping engineering students organize placement readiness—combining dashboard progress tracking, student profile management, AI resume analysis, skill-gap diagnostics, DSA practice, mock interviews, and job tracking.",
+      "Production-style multi-screen web app deployed on Vercel helping engineering students organize placement readiness—combining live ATS resume keyword/metric scoring, persistent DSA tracking with per-problem approaches, Kanban job tracking, timed rubric mock interviews, and AI career coaching.",
     metrics: [
       { value: "LIVE", label: "Vercel Deployment" },
-      { value: "8+ Views", label: "Integrated Workflows" },
-      { value: "React/TS", label: "Type-Safe Architecture" },
+      { value: "12 Views", label: "Interactive Suite" },
+      { value: "React/TS", label: "Type-Safe Build" },
     ],
-    stack: ["TypeScript", "React", "Vite", "React Router"],
+    stack: ["TypeScript", "React", "Vite", "React Router", "LocalStorage"],
     githubUrl: "https://github.com/Annamdevula-Nissi-Grace/placementpilot-ai-dev",
     liveUrl: "https://placementpilot-ai-dev.vercel.app",
     problem:
-      "Students preparing for software engineering placements scatter tasks across spreadsheets, resume tools, DSA trackers, and interview notes. PlacementPilot consolidates the workflow into one cohesive interface.",
+      "Students preparing for software engineering placements scatter tasks across spreadsheets, resume tools, DSA trackers, and interview notes. PlacementPilot consolidates the workflow into one cohesive, zero-friction interface.",
     highlights: [
-      "Multi-screen architecture covering Dashboard readiness overview, Student Profile editor, AI Resume Analyzer upload & scoring flow, and Skill-Gap Analysis prioritization.",
-      "Responsive layout tested for desktop, tablet, and mobile viewports with clean modular TypeScript components.",
+      "Live Resume Analyzer evaluates uploaded or pasted resume text for ATS keywords, action verbs, and quantified metric density with persistent version history.",
+      "Interactive DSA tracker with topic/difficulty/search filters and per-problem algorithmic patterns, plus a stage-cycling Kanban Job Tracker and timed rubric-scored Mock Interview workspace.",
       "Publicly deployed and verified live at placementpilot-ai-dev.vercel.app.",
     ],
     limitation:
-      "Designed as a career-prep product prototype; AI suggestions and scoring are oriented toward guided student preparation workflows.",
+      "Persists user progress and resume evaluations locally in browser storage for instant zero-login access.",
   },
   {
     id: "pocketpilot",
     index: "04",
     title: "PocketPilot AI",
-    subtitle: "Multi-currency personal finance assistant with Gemini AI & RLS privacy",
+    subtitle: "Multi-currency personal finance assistant with Gemini AI, RLS privacy & 1-click Demo",
     category: "Full-Stack AI",
     year: "2026",
     featured: false,
     image: "./assets/pocketpilot.jpg",
-    imageAlt: "Minimal modular balance blocks and intersecting circles representing multi-currency finance",
+    imageAlt: "Live screenshot of the PocketPilot AI financial dashboard displaying monthly income, expenses, remaining balance, and weekly spending trends",
     summary:
-      "Built for the Fintech AI Hackathon: combines Gemini 1.5 Flash conversational & voice coaching, AI-Vision receipt OCR, auto-currency conversion for students/NRIs, and private Supabase storage locked with PostgreSQL Row Level Security.",
-    metricLine: "LIVE on Vercel · Gemini 1.5 Flash + Supabase RLS",
+      "Full-stack personal finance assistant featuring a 1-click Interactive Demo Workspace alongside Supabase PostgreSQL Row Level Security, multi-currency expense tracking, receipt scanning, and Markdown financial breakdown tables.",
+    metricLine: "LIVE on Vercel · 1-Click Demo + Supabase RLS",
     metrics: [
       { value: "LIVE", label: "Vercel Deployment" },
+      { value: "1-Click", label: "Demo Workspace" },
       { value: "RLS", label: "PostgreSQL Security" },
-      { value: "OCR", label: "Receipt Extraction" },
     ],
-    stack: ["TypeScript", "React", "Supabase", "PostgreSQL RLS", "Gemini 1.5 Flash"],
+    stack: ["TypeScript", "React", "Supabase", "PostgreSQL RLS", "Gemini AI"],
     githubUrl: "https://github.com/Annamdevula-Nissi-Grace/pocketpilot-ai-fin",
     liveUrl: "https://pocketpilotai-azure.vercel.app",
     problem:
       "Students and global travelers juggling multiple currencies struggle to log expenses consistently without exposing sensitive banking details.",
     highlights: [
-      "Voice and natural-language coaching powered by Gemini 1.5 Flash generating structured Markdown spending breakdowns.",
-      "Receipt OCR workflow storing proofs inside private Supabase buckets while extracting only currency, amount, and category.",
-      "Enforces PostgreSQL Row Level Security (RLS) so database queries strictly isolate each user’s financial records.",
+      "1-click Interactive Demo Workspace lets recruiters immediately test adding/deleting transactions, receipt parsing, budget limits, and AI Markdown spending tables without creating an account.",
+      "Cloud mode enforces Supabase PostgreSQL Row Level Security (RLS) and private receipt buckets so queries strictly isolate each user’s financial records.",
     ],
     limitation:
-      "Hackathon build demonstrating privacy-first architecture; not connected to live banking rails.",
+      "Demonstrates privacy-first personal finance architecture; not connected to live banking rails.",
   },
   {
     id: "flood-risk",
@@ -248,7 +247,7 @@ const PROJECTS = [
     year: "2026",
     featured: false,
     image: "./assets/flood-risk.jpg",
-    imageAlt: "Minimal cartographic contour lines curving across a river basin with a sienna target marker",
+    imageAlt: "Actual Flood Risk Model Feature Importance bar chart and Decision Tree Confusion Matrix from the repository evaluation",
     summary:
       "Evaluates 4 classifiers across a balanced 10,000-row, 14-feature Indian flood dataset with GeoPandas, Shapely, and Folium interactive maps inside a Streamlit app—transparently documenting weak ROC-AUC separability.",
     metricLine: "CV F1 0.612 · Test Recall 0.654 · 10k rows",
@@ -274,19 +273,19 @@ const PROJECTS = [
     id: "solvyn",
     index: "06",
     title: "Solvyn — Adaptive Career Guide",
-    subtitle: "Personalized daily plans, DSA paths, quizzes & company news feed",
+    subtitle: "Personalized daily plans, DSA paths, quizzes & company briefings",
     category: "Full-Stack AI",
     year: "2026",
     featured: false,
     image: "./assets/solvyn.jpg",
-    imageAlt: "Geometric radial dial with branching pathways representing adaptive learning routes",
+    imageAlt: "Live screenshot of Solvyn showing the generated Day 1 morning/afternoon/evening study plan, daily checklist, and target companies",
     summary:
-      "Vite + React career prep application featuring adaptive onboarding and student classification, daily study plans, DSA learning paths with local progress persistence, scored quizzes with explanations, and a curated company news feed.",
-    metricLine: "LIVE on Vercel · Modular React + Vite",
+      "Vite + React career prep application with a 1-click Instant Demo Workspace, adaptive student classification, structured daily study plans, 9 DSA topic paths with Socratic hints & solutions, scored quizzes, and company hiring briefings.",
+    metricLine: "LIVE on Vercel · 1-Click Demo + React/Vite",
     metrics: [
       { value: "LIVE", label: "Vercel Deployment" },
-      { value: "5 Views", label: "Core Modules" },
-      { value: "Local", label: "Progress Persistence" },
+      { value: "9 Topics", label: "DSA Learning Paths" },
+      { value: "1-Click", label: "Demo Workspace" },
     ],
     stack: ["JavaScript", "React", "Vite", "React Router", "CSS"],
     githubUrl: "https://github.com/Annamdevula-Nissi-Grace/Solvyn",
@@ -294,12 +293,12 @@ const PROJECTS = [
     problem:
       "Early-stage students often feel overwhelmed choosing what to study next for tech placements. Solvyn turns onboarding signals into a concrete daily plan.",
     highlights: [
-      "Clean component architecture spanning auth, onboarding classifier, Today plan, DSA tracker, quiz attempts with scoring/explanations, and news feed.",
-      "Client-side storage persistence keeps study streaks and quiz history intact across sessions.",
+      "1-click Instant Demo Workspace launches directly into an active Mixed-Target study dashboard with working daily plan generation, Socratic DSA hints, interview explanation scoring, and company briefings.",
+      "Client-side storage persistence keeps study streaks, XP, and quiz history intact across sessions.",
       "Publicly deployed and verified live at solvyn-rho.vercel.app.",
     ],
     limitation:
-      "Uses client-side local persistence rather than a multi-device backend database.",
+      "Uses client-side local persistence rather than a multi-device cloud database.",
   },
   {
     id: "weather-flutter",
@@ -338,18 +337,19 @@ const PROJECTS = [
     category: "Apps & Systems",
     year: "2026",
     featured: false,
-    svgCover: SVG_COVERS.tracker,
+    image: "./assets/lab-tracker.jpg",
+    imageAlt: "Live screenshot of the QFNN-FFD Research Lab 4-member team tracker portal",
     summary:
-      "Collaborative web tool built for 3 students and 1 mentor to share real-time progress across a 12-week syllabus—featuring day-by-day locks, weekly revision quizzes, 5 spoiler-free recall prompts per completed day, streaks, and 89-day deadline math.",
-    metricLine: "89-Day Deadline Engine · Team Feed",
+      "Collaborative web tool deployed on GitHub Pages for 3 students and 1 mentor to share real-time progress across a 12-week syllabus—featuring day-by-day locks, weekly revision quizzes, 5 spoiler-free recall prompts per completed day, streaks, and 89-day deadline math.",
+    metricLine: "LIVE on GitHub Pages · 89-Day Deadline Engine",
     metrics: [
       { value: "12 Wks", label: "Locked Roadmap" },
       { value: "89 Days", label: "Buffer-Aware Counter" },
       { value: "5 Qs/day", label: "Recall Self-Check" },
     ],
-    stack: ["HTML", "CSS", "JavaScript", "Notifications API"],
+    stack: ["HTML", "CSS", "JavaScript", "GitHub Pages"],
     githubUrl: "https://github.com/Annamdevula-Nissi-Grace/tracker",
-    liveUrl: null,
+    liveUrl: "https://annamdevula-nissi-grace.github.io/tracker/",
     problem:
       "Research reading groups lose momentum when progress lives in scattered chats. This tracker keeps every member aligned on daily milestones and accountability.",
     highlights: [
@@ -357,7 +357,7 @@ const PROJECTS = [
       "Live Team Progress view displays each member’s current day, streak, missed days, and completion feed.",
     ],
     limitation:
-      "Uses lightweight client-side name/password gating suited for small trusted study teams, not production authentication.",
+      "Gated by a lightweight team password for the 4 research lab members.",
   },
   {
     id: "awsml-hackathon",
@@ -877,7 +877,7 @@ function initTheme() {
    ========================================================================== */
 
 const GH_USER = "Annamdevula-Nissi-Grace";
-const GH_CACHE_KEY = "ng_portfolio_gh_repos_v1";
+const GH_CACHE_KEY = "ng_portfolio_gh_repos_v2";
 const GH_CACHE_TTL_MS = 60 * 60 * 1000;
 const BLOCKED_HOMEPAGES = new Set(["https://pocketpilot-ivory.vercel.app"]);
 
