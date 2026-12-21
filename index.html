@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Annamdevula Nissi Grace — AI &amp; ML Projects Portfolio</title>
+  <meta
+    name="description"
+    content="Projects portfolio of Annamdevula Nissi Grace — B.Tech AI & ML student at SRKR Engineering College building audited ML benchmarks, classifiers, and full-stack AI applications."
+  />
+  <meta property="og:title" content="Annamdevula Nissi Grace — AI & ML Portfolio" />
+  <meta
+    property="og:description"
+    content="Selected ML research, deployed full-stack AI apps, and data systems by Annamdevula Nissi Grace. Open to job & internship opportunities."
+  />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#f6f4ef" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23161614'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='19' fill='%23f6f4ef'%3EN%3C/text%3E%3C/svg%3E"
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <!-- Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Annamdevula Nissi Grace home">
+        <span class="brand-mark" aria-hidden="true">N</span>
+        <span>A. Nissi Grace</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="#projects" class="nav-link active">Projects</a>
+        <a href="#qualifications" class="nav-link">Qualifications</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="themeToggle"
+          aria-label="Toggle light or dark theme"
+          title="Toggle theme"
+        >
+          <svg id="themeIconMoon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+          <svg id="themeIconSun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+            <circle cx="12" cy="12" r="5" />
+            <line x1="12" y1="1" x2="12" y2="3" />
+            <line x1="12" y1="21" x2="12" y2="23" />
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+            <line x1="1" y1="12" x2="3" y2="12" />
+            <line x1="21" y1="12" x2="23" y2="12" />
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+          </svg>
+        </button>
+
+        <a
+          href="https://github.com/Annamdevula-Nissi-Grace"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="icon-btn"
+          aria-label="GitHub profile"
+          title="GitHub"
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z" />
+          </svg>
+        </a>
+
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="mobileMenuBtn"
+          aria-expanded="false"
+          aria-controls="navLinks"
+          aria-label="Open navigation menu"
+        >
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="17" x2="21" y2="17" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">
+            <span>B.Tech AI &amp; ML · 2024–2028</span>
+            <span class="eyebrow-sep" aria-hidden="true">/</span>
+            <span>Bhimavaram, India</span>
+            <span class="eyebrow-sep" aria-hidden="true">/</span>
+            <span class="eyebrow-accent">Open to Internships</span>
+          </div>
+
+          <h1 class="hero-title">
+            Annamdevula<br /><em>Nissi Grace</em>
+          </h1>
+
+          <p class="hero-summary">
+            AI &amp; Machine Learning undergraduate at SRKR Engineering College (CGPA 8.9) building
+            audited ML benchmarks, evaluated classification systems, and deployed full-stack AI
+            products with clear metrics and honest error analysis.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              Explore Projects
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="12" y1="5" x2="12" y2="19" />
+                <polyline points="19 12 12 19 5 12" />
+              </svg>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/annamdevula-nissi-grace-97b142321"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline"
+            >
+              LinkedIn
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7" />
+                <polyline points="7 7 17 7 17 17" />
+              </svg>
+            </a>
+            <a
+              href="https://github.com/Annamdevula-Nissi-Grace"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline"
+            >
+              GitHub
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7" />
+                <polyline points="7 7 17 7 17 17" />
+              </svg>
+            </a>
+            <button type="button" class="btn btn-ghost" id="copyEmailHero">
+              Copy Email
+            </button>
+          </div>
+        </div>
+
+        <aside class="ledger" aria-label="Portfolio snapshot metrics">
+          <div class="ledger-caption">
+            <span>Candidate Snapshot</span>
+            <span>Dec 2026</span>
+          </div>
+          <div class="ledger-list">
+            <div class="ledger-item">
+              <span class="ledger-val">8.9</span>
+              <span class="ledger-label">B.Tech AIML CGPA<br />SRKR Engineering College</span>
+            </div>
+            <div class="ledger-item">
+              <span class="ledger-val" id="repoCountVal">17</span>
+              <span class="ledger-label">Public GitHub Repos<br />ML, Web &amp; Flutter</span>
+            </div>
+            <div class="ledger-item">
+              <span class="ledger-val">3</span>
+              <span class="ledger-label">Live Deployed Apps<br />Production Vercel URLs</span>
+            </div>
+            <div class="ledger-item">
+              <span class="ledger-val">203k+</span>
+              <span class="ledger-label">Graph Transactions<br />Audited AML Benchmark</span>
+            </div>
+          </div>
+          <p class="ledger-note">
+            <span>Target roles: AI/ML, Data Science &amp; AI Evaluation</span>
+            <a href="#contact">Get in touch</a>
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Projects (Centerpiece) -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Selected Work · 2024–2026</span>
+            <h2 class="section-title">Projects &amp; Case Studies</h2>
+          </div>
+          <p class="section-desc">
+            Every project below is grounded in public repositories or resume documentation. Select
+            any entry to inspect architecture, verified metrics, and limitations.
+          </p>
+        </div>
+
+        <!-- Filter & Search Toolbar -->
+        <div class="toolbar" role="region" aria-label="Filter projects">
+          <div class="filter-group" id="filterGroup" role="group" aria-label="Project categories"></div>
+          <div class="search-wrap">
+            <svg class="search-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" />
+              <line x1="21" y1="21" x2="16.65" y2="16.65" />
+            </svg>
+            <label for="projectSearch" class="sr-only">Search projects by name, skill, or stack</label>
+            <input
+              type="search"
+              id="projectSearch"
+              class="search-input"
+              placeholder="Search Python, React, SQL, ML…"
+              autocomplete="off"
+            />
+          </div>
+        </div>
+
+        <!-- Featured Case Studies (shown when viewing All with empty search) -->
+        <div id="featuredWrapper">
+          <div class="featured-label-row">
+            <span>Featured Case Studies</span>
+            <span>01 — 03</span>
+          </div>
+          <div class="featured-list" id="featuredList"></div>
+        </div>
+
+        <!-- Full / Filtered Index Grid -->
+        <div id="archiveWrapper">
+          <div class="featured-label-row" id="archiveLabelRow">
+            <span>More Builds &amp; Experiments</span>
+            <span id="archiveCount">7 Projects</span>
+          </div>
+          <div class="archive-grid" id="archiveGrid"></div>
+        </div>
+
+        <div class="empty-state" id="emptyState" hidden>
+          <p>No projects match your current filter and search query.</p>
+          <button type="button" class="btn btn-outline btn-sm" id="resetFiltersBtn">
+            Reset filters
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Compact Qualifications & Stack (Supports Job/Internship Applications) -->
+    <section class="section" id="qualifications">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Academic &amp; Technical Profile</span>
+            <h2 class="section-title">Qualifications</h2>
+          </div>
+          <button type="button" class="btn btn-outline btn-sm" id="printBtn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 6 2 18 2 18 9" />
+              <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+              <rect x="6" y="14" width="12" height="8" />
+            </svg>
+            Print / Save PDF
+          </button>
+        </div>
+
+        <div class="profile-grid">
+          <!-- Left Column: Education & Certifications -->
+          <div>
+            <div class="profile-block reveal">
+              <h3 class="block-label">Education</h3>
+              <div class="edu-item">
+                <span class="edu-school">SRKR Engineering College, Bhimavaram</span>
+                <span class="edu-year">2024 – 2028</span>
+                <div class="edu-degree">
+                  B.Tech in Artificial Intelligence &amp; Machine Learning
+                  <span class="edu-score">CGPA 8.9</span>
+                </div>
+              </div>
+              <div class="edu-item">
+                <span class="edu-school">Sasi College, Bhimavaram</span>
+                <span class="edu-year">2022 – 2024</span>
+                <div class="edu-degree">
+                  Intermediate (MPC)
+                  <span class="edu-score">97%</span>
+                </div>
+              </div>
+              <div class="edu-item">
+                <span class="edu-school">BVRM Girls School, Bhimavaram</span>
+                <span class="edu-year">2021 – 2022</span>
+                <div class="edu-degree">
+                  10th Class (SSC)
+                  <span class="edu-score">91%</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="profile-block reveal">
+              <h3 class="block-label">Certifications</h3>
+              <div class="edu-item">
+                <span class="edu-school">Python for Data Science — Analytics Vidhya</span>
+                <span class="edu-year">Dec 2025</span>
+                <div class="edu-degree">
+                  Python fundamentals, pandas &amp; NumPy data manipulation, Matplotlib visualization.
+                </div>
+              </div>
+              <div class="edu-item">
+                <span class="edu-school">SQL Intermediate — Sololearn</span>
+                <span class="edu-year">Dec 2025</span>
+                <div class="edu-degree">
+                  Aggregate functions, CASE statements, keys, joins, multi-table queries &amp; subqueries.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Skills & Evaluation Strengths -->
+          <div>
+            <div class="profile-block reveal">
+              <h3 class="block-label">Technical Stack</h3>
+              <div class="skill-matrix">
+                <div class="skill-row">
+                  <span class="skill-cat">Languages</span>
+                  <span class="skill-vals">Python, SQL, TypeScript, JavaScript, Dart, HTML/CSS</span>
+                </div>
+                <div class="skill-row">
+                  <span class="skill-cat">ML &amp; Research</span>
+                  <span class="skill-vals">PyTorch, scikit-learn, Pandas, NumPy, Matplotlib, Seaborn, statistical hypothesis testing</span>
+                </div>
+                <div class="skill-row">
+                  <span class="skill-cat">Geospatial &amp; UI</span>
+                  <span class="skill-vals">GeoPandas, Shapely, Folium, Gradio, Streamlit, Hugging Face Spaces</span>
+                </div>
+                <div class="skill-row">
+                  <span class="skill-cat">Web &amp; Mobile</span>
+                  <span class="skill-vals">React, Vite, React Router, Flutter, Supabase (PostgreSQL &amp; RLS), REST APIs</span>
+                </div>
+                <div class="skill-row">
+                  <span class="skill-cat">Databases</span>
+                  <span class="skill-vals">Relational schema design, ER diagrams, 3NF normalization, joins, window functions</span>
+                </div>
+                <div class="skill-row">
+                  <span class="skill-cat">Foundations</span>
+                  <span class="skill-vals">DSA, Git &amp; GitHub, Jupyter / Colab, model evaluation &amp; reproducible pipelines</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="profile-block reveal">
+              <h3 class="block-label">Strengths for AI Evaluation &amp; ML Roles</h3>
+              <ul class="strength-list">
+                <li><strong>Evidence-first evaluation:</strong> Reports honest null results and dataset limitations alongside strong wins (e.g. Holm-corrected tests &amp; ROC-AUC checks).</li>
+                <li><strong>Structured execution:</strong> Follows technical rubrics and reproducible experiment specs precisely across multi-seed runs and documentation.</li>
+                <li><strong>Languages spoken:</strong> Telugu (Native), English (Proficient), Hindi, Spanish (Beginner).</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div>
+            <span class="section-kicker">Available for Opportunities</span>
+            <h2 class="contact-title">Let’s build &amp; evaluate thoughtful AI systems.</h2>
+            <p class="contact-sub">
+              Actively seeking AI/ML Engineering, Data Science, Full-Stack AI, and AI Evaluation
+              internships or project collaborations.
+            </p>
+            <div class="hero-actions">
+              <a href="mailto:nissipradeep1317@gmail.com" class="btn btn-primary">Send Email</a>
+              <button type="button" class="btn btn-outline" id="copyEmailFooter">Copy Address</button>
+            </div>
+          </div>
+
+          <div class="contact-details">
+            <div class="contact-row">
+              <span class="contact-row-label">Email</span>
+              <a href="mailto:nissipradeep1317@gmail.com" class="contact-row-val">nissipradeep1317@gmail.com</a>
+            </div>
+            <div class="contact-row">
+              <span class="contact-row-label">Phone</span>
+              <a href="tel:+916305373067" class="contact-row-val">+91-6305373067</a>
+            </div>
+            <div class="contact-row">
+              <span class="contact-row-label">GitHub</span>
+              <a
+                href="https://github.com/Annamdevula-Nissi-Grace"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-row-val"
+              >
+                github.com/Annamdevula-Nissi-Grace ↗
+              </a>
+            </div>
+            <div class="contact-row">
+              <span class="contact-row-label">LinkedIn</span>
+              <a
+                href="https://www.linkedin.com/in/annamdevula-nissi-grace-97b142321"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-row-val"
+              >
+                annamdevula-nissi-grace ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Annamdevula Nissi Grace · Bhimavaram, Andhra Pradesh</span>
+      <span class="mono">Built with semantic HTML, Vanilla CSS &amp; JS</span>
+    </div>
+  </footer>
+
+  <!-- Case Study Slide-Over Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
+  <aside
+    class="drawer"
+    id="projectDrawer"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="drawerTitle"
+    aria-hidden="true"
+  >
+    <div class="drawer-header">
+      <div class="drawer-nav">
+        <span class="drawer-pos" id="drawerPos">01 / 10</span>
+        <button type="button" class="icon-btn" id="drawerPrev" aria-label="Previous project">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="15 18 9 12 15 6" />
+          </svg>
+        </button>
+        <button type="button" class="icon-btn" id="drawerNext" aria-label="Next project">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="9 18 15 12 9 6" />
+          </svg>
+        </button>
+      </div>
+      <button type="button" class="icon-btn" id="drawerClose" aria-label="Close case study">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+    </div>
+    <div class="drawer-body" id="drawerBody"></div>
+    <div class="drawer-footer" id="drawerFooter"></div>
+  </aside>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
