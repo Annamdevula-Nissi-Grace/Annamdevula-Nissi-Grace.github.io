@@ -19,8 +19,8 @@
     <meta property="og:image" content="https://annamdevula-nissi-grace.github.io/assets/og-image.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="theme-color" content="#07080c" />
-    <script type="module" crossorigin src="./assets/index-CZROJRnz.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-D-eLxCwm.css">
+    <script type="module" crossorigin src="./assets/index-0gmm0zbJ.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BrR2s_E6.css">
   </head>
   <body>
     <!-- FIXED TOP BAR -->
@@ -53,15 +53,21 @@
         <canvas id="hero-ring-canvas" class="hero-ring-canvas" aria-hidden="true"></canvas>
         <div class="hero-shade" aria-hidden="true"></div>
 
-        <figure class="hero-portrait-wrap">
+        <figure class="hero-portrait-wrap" id="hero-portrait-stack">
           <img
-            src="./assets/portrait.webp"
-            alt="Stylized portrait of Annamdevula Nissi Grace in a blue blazer"
-            class="hero-portrait"
-            width="670"
-            height="1051"
+            src="./assets/portrait-center.webp"
+            alt="Photorealistic studio portrait of Annamdevula Nissi Grace in a blue blazer"
+            class="hero-portrait hero-angle is-base"
+            data-angle="center"
+            width="864"
+            height="1033"
             fetchpriority="high"
           />
+          <img src="./assets/portrait-left.webp" alt="" class="hero-portrait hero-angle" data-angle="left" aria-hidden="true" width="864" height="1033" />
+          <img src="./assets/portrait-right.webp" alt="" class="hero-portrait hero-angle" data-angle="right" aria-hidden="true" width="864" height="1033" />
+          <img src="./assets/portrait-up.webp" alt="" class="hero-portrait hero-angle" data-angle="up" aria-hidden="true" width="864" height="1033" />
+          <img src="./assets/portrait-down.webp" alt="" class="hero-portrait hero-angle" data-angle="down" aria-hidden="true" width="864" height="1033" />
+          <img src="./assets/portrait-talk.webp" alt="" class="hero-portrait hero-angle" data-angle="talk" aria-hidden="true" width="864" height="1033" />
         </figure>
 
         <div class="hero-grid">
@@ -78,13 +84,13 @@
               </button>
               <button
                 type="button"
-                class="voice-pill"
-                id="hero-voice-btn"
+                class="voice-pill tour-launch-btn"
+                id="start-tour-btn"
                 aria-pressed="false"
-                title="Play voice introduction"
+                title="Watch hands-free guided video tour narrated by Nissi"
               >
                 <span class="voice-bars" aria-hidden="true"><i></i><i></i><i></i></span>
-                <span>“Hello, I am Nissi”</span>
+                <span>▶ Watch Guided Tour</span>
               </button>
             </div>
           </div>
@@ -630,6 +636,32 @@
         </div>
       </div>
     </div>
+
+    <!-- FLOATING GUIDED VIDEO TOUR NARRATOR DOCK -->
+    <aside class="tour-dock" id="tour-dock" hidden aria-live="polite" aria-label="Guided Portfolio Tour">
+      <div class="tour-avatar" id="tour-avatar">
+        <img src="./assets/portrait-center.webp" alt="Nissi Grace narrating" class="tour-angle is-active" data-tangle="center" />
+        <img src="./assets/portrait-talk.webp" alt="" class="tour-angle" data-tangle="talk" aria-hidden="true" />
+        <img src="./assets/portrait-left.webp" alt="" class="tour-angle" data-tangle="left" aria-hidden="true" />
+        <img src="./assets/portrait-right.webp" alt="" class="tour-angle" data-tangle="right" aria-hidden="true" />
+        <img src="./assets/portrait-up.webp" alt="" class="tour-angle" data-tangle="up" aria-hidden="true" />
+        <img src="./assets/portrait-down.webp" alt="" class="tour-angle" data-tangle="down" aria-hidden="true" />
+      </div>
+      <div class="tour-body">
+        <div class="tour-top">
+          <span class="mono-blue" id="tour-chapter">01 / 07 · HERO</span>
+          <span class="tour-status" id="tour-status">Narrating</span>
+        </div>
+        <p class="tour-caption" id="tour-caption">Hello, I am Nissi Grace. Welcome to my portfolio.</p>
+        <div class="tour-progress"><span id="tour-progress-fill"></span></div>
+        <div class="tour-controls">
+          <button type="button" class="tour-btn" id="tour-prev" aria-label="Previous chapter">⏮</button>
+          <button type="button" class="tour-btn tour-btn--primary" id="tour-pause">⏸ Pause</button>
+          <button type="button" class="tour-btn" id="tour-next" aria-label="Next chapter">⏭</button>
+          <button type="button" class="tour-btn tour-btn--exit" id="tour-exit">✕ Normal View</button>
+        </div>
+      </div>
+    </aside>
 
     <!-- COPY TOAST -->
     <div class="toast" id="toast" role="status" aria-live="polite">Email copied to clipboard</div>
