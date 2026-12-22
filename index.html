@@ -19,8 +19,8 @@
     <meta property="og:image" content="https://annamdevula-nissi-grace.github.io/assets/og-image.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="theme-color" content="#07080c" />
-    <script type="module" crossorigin src="./assets/index-BtB7ZNab.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Cfjq9-2o.css">
+    <script type="module" crossorigin src="./assets/index-mqY89caR.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Cylg3JBy.css">
   </head>
   <body>
     <!-- FIXED TOP BAR -->
@@ -30,8 +30,9 @@
       </a>
       <nav class="topnav" aria-label="Primary navigation">
         <a href="#why-door" data-nav="about">About</a>
-        <a href="#work" data-nav="work">Work</a>
-        <a href="#projects" data-nav="projects">Projects</a>
+        <a href="#cert-gallery" data-nav="cert-gallery">Certificates</a>
+        <a href="#project-gallery" data-nav="project-gallery">Projects</a>
+        <a href="#work" data-nav="work">Studio</a>
         <a href="#skills" data-nav="skills">Skills</a>
         <a href="#journey" data-nav="journey">Journey</a>
         <a href="#contact" data-nav="contact">Contact</a>
@@ -70,10 +71,22 @@
               <span class="line-mask"><span class="line-inner">AI &amp; ML</span></span>
               <span class="line-mask"><span class="line-inner"><em>Developer</em></span></span>
             </h1>
-            <button type="button" class="pill-cta hero-fade" id="hero-cta">
-              <span class="pill-arrow" aria-hidden="true">↓</span>
-              <span class="pill-label">See my work</span>
-            </button>
+            <div class="hero-cta-row hero-fade">
+              <button type="button" class="pill-cta" id="hero-cta">
+                <span class="pill-arrow" aria-hidden="true">↓</span>
+                <span class="pill-label">See my work</span>
+              </button>
+              <button
+                type="button"
+                class="voice-pill"
+                id="hero-voice-btn"
+                aria-pressed="false"
+                title="Play voice introduction"
+              >
+                <span class="voice-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span>“Hello, I am Nissi”</span>
+              </button>
+            </div>
           </div>
 
           <div class="hero-right hero-fade">
@@ -166,8 +179,19 @@
               </div>
 
               <div class="about-text-col">
-                <div class="sec-label sec-label--light">
-                  <span class="dot"></span><span>About me</span><span class="hairline"></span>
+                <div class="about-label-row">
+                  <div class="sec-label sec-label--light">
+                    <span class="dot"></span><span>About me</span><span class="hairline"></span>
+                  </div>
+                  <button
+                    type="button"
+                    class="voice-pill voice-pill--light"
+                    id="about-voice-btn"
+                    aria-pressed="false"
+                  >
+                    <span class="voice-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+                    <span>Listen to my intro</span>
+                  </button>
                 </div>
                 <h2 class="about-headline">
                   Building ML systems that are <em>measurable, clear, and usable.</em>
@@ -210,6 +234,95 @@
           </div>
 
           <div class="door-fade-curtain" id="door-fade-curtain" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <!-- INTERACTIVE CIRCULAR CERTIFICATIONS GALLERY -->
+      <section class="section section--cert-gallery" id="cert-gallery" data-theme="dark">
+        <div class="cg-inner">
+          <div class="cg-head">
+            <div>
+              <div class="sec-label">
+                <span class="dot"></span><span>Certifications Gallery</span><span class="hairline"></span>
+              </div>
+              <h2 class="cg-title">Verified credentials, <em>in orbit</em></h2>
+            </div>
+            <p class="mono-dim cg-hint">
+              Click any surrounding certificate to center it · Click the center certificate to inspect details
+            </p>
+          </div>
+
+          <div class="cert-orbit-stage" id="cert-orbit-stage">
+            <div class="cert-orbit-ring" id="cert-orbit-ring"></div>
+
+            <aside class="cert-detail-panel" id="cert-detail-panel" aria-hidden="true">
+              <p class="mono-blue" id="cert-d-num">01 / 06</p>
+              <h3 class="cert-d-name" id="cert-d-name"></h3>
+              <p class="cert-d-issuer" id="cert-d-issuer"></p>
+              <p class="cert-d-desc" id="cert-d-desc"></p>
+              <div class="cert-d-skills" id="cert-d-skills"></div>
+              <div class="cert-d-actions">
+                <button type="button" class="studio-open-btn" id="cert-back-btn">
+                  ← Back to Circular Gallery
+                </button>
+                <button type="button" class="mono-link" id="cert-next-btn">
+                  Next Certificate →
+                </button>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- INTERACTIVE 3D LAYERED PROJECTS GALLERY (ALL 6 PROJECTS) -->
+      <section class="section section--project-gallery" id="project-gallery" data-theme="dark">
+        <div class="pg-inner">
+          <div class="pg-head">
+            <div>
+              <div class="sec-label">
+                <span class="dot"></span><span>Interactive Projects</span><span class="hairline"></span>
+              </div>
+              <h2 class="pg-title">Six shipped builds, <em>explore each layer</em></h2>
+            </div>
+            <p class="mono-dim pg-hint">
+              Hover for 3D depth · Click any project to inspect live demo, architecture &amp; repository
+            </p>
+          </div>
+
+          <div class="pg-stage" id="pg-stage">
+            <div class="pg-grid" id="pg-grid"></div>
+
+            <div class="pg-detail" id="pg-detail" hidden>
+              <div class="pg-detail-left">
+                <div class="pg-detail-frame">
+                  <img id="pg-d-img" src="" alt="" />
+                </div>
+                <div class="pg-detail-thumbs" id="pg-d-thumbs"></div>
+              </div>
+              <div class="pg-detail-right">
+                <p class="mono-blue" id="pg-d-kind"></p>
+                <h3 class="pg-d-title" id="pg-d-title"></h3>
+                <p class="pg-d-desc" id="pg-d-desc"></p>
+                <div class="pg-d-tech" id="pg-d-tech"></div>
+                <div class="pg-d-links">
+                  <a id="pg-d-demo" href="#" target="_blank" rel="noopener noreferrer" class="pill-cta pill-cta--dark">
+                    <span class="pill-arrow pill-arrow--blue" aria-hidden="true">↗</span>
+                    <span class="pill-label">Open Live Demo</span>
+                  </a>
+                  <a id="pg-d-gh" href="#" target="_blank" rel="noopener noreferrer" class="studio-open-btn">
+                    View on GitHub ↗
+                  </a>
+                </div>
+                <div class="pg-d-nav">
+                  <button type="button" class="mono-link" id="pg-back-btn">← Back to Project Gallery</button>
+                  <div class="pg-d-step">
+                    <button type="button" class="mono-link" id="pg-prev-btn">← Prev</button>
+                    <button type="button" class="mono-link" id="pg-next-btn">Next →</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
